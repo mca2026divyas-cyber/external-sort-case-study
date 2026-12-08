@@ -1,9 +1,20 @@
-test_empty_file (test_external_sort.ExternalSortTests.test_empty_file) ... ok
-test_external_sorted_and_stable (test_external_sort.ExternalSortTests.test_external_sorted_and_stable) ... ok
-test_invalid_parameters (test_external_sort.ExternalSortTests.test_invalid_parameters) ... ok
-test_matches_memory_baseline (test_external_sort.ExternalSortTests.test_matches_memory_baseline) ... ok
+============================= test session starts ==============================
+platform darwin -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- /Users/divysandipmore/Downloads/external_sort_case_study/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/divysandipmore/Downloads/external_sort_case_study
+collecting ... collected 12 items
 
-----------------------------------------------------------------------
-Ran 4 tests in 0.009s
+tests/test_external_sort.py::ExternalSortTests::test_all_duplicate_keys_keep_input_order PASSED [  8%]
+tests/test_external_sort.py::ExternalSortTests::test_already_sorted_input PASSED [ 16%]
+tests/test_external_sort.py::ExternalSortTests::test_empty_file PASSED   [ 25%]
+tests/test_external_sort.py::ExternalSortTests::test_external_sorted_and_stable PASSED [ 33%]
+tests/test_external_sort.py::ExternalSortTests::test_fan_in_larger_than_number_of_runs PASSED [ 41%]
+tests/test_external_sort.py::ExternalSortTests::test_hand_worked_example PASSED [ 50%]
+tests/test_external_sort.py::ExternalSortTests::test_invalid_parameters PASSED [ 58%]
+tests/test_external_sort.py::ExternalSortTests::test_matches_memory_baseline PASSED [ 66%]
+tests/test_external_sort.py::ExternalSortTests::test_reverse_sorted_input PASSED [ 75%]
+tests/test_external_sort.py::ExternalSortTests::test_single_record PASSED [ 83%]
+tests/test_external_sort.py::ExternalSortTests::test_stable_across_multiple_merge_passes PASSED [ 91%]
+tests/test_external_sort.py::ExternalSortTests::test_uneven_final_run PASSED [100%]
 
-OK
+============================== 12 passed in 0.03s ==============================

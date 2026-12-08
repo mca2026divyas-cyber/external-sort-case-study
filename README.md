@@ -38,3 +38,10 @@ The sort key is `timestamp`. Equal timestamps retain input order by carrying the
 
 ## Important interpretation
 The `disk_reads` and `disk_writes` counters are logical CSV-record operations performed by the algorithm, not operating-system physical I/O counters. `bytes_read` and `bytes_written` are approximate serialized row-byte totals. Timings depend on machine, filesystem cache, and Python version. Re-run benchmarks on the submission machine and report the environment.
+
+## Deliverables
+- `docs/DESIGN.md`: algorithm design document
+- `docs/REPORT.md`: benchmark and analysis report
+- `src/` and `tests/`: source code and 12 unit tests
+- `results/`: benchmark.csv, benchmark_comparison.png, test_output.txt
+- `presentation/External_Sorting_Slides.pptx`: 4-slide presentation
