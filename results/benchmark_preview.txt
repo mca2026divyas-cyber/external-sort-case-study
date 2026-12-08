@@ -1,0 +1,11 @@
+Starter benchmark generated in this environment. Rerun `python benchmark.py` for the full set.
+{'records': 1000, 'method': 'memory', 'run_size': '', 'fan_in': '', 'median_seconds': 0.0029501289999984692, 'disk_reads': 1000, 'disk_writes': 1000, 'initial_runs': 0, 'merge_passes': 0}
+{'records': 1000, 'method': 'external', 'run_size': 500, 'fan_in': 2, 'median_seconds': 0.00840394599999783, 'disk_reads': 3000, 'disk_writes': 3000, 'initial_runs': 2, 'merge_passes': 1}
+{'records': 1000, 'method': 'external', 'run_size': 500, 'fan_in': 4, 'median_seconds': 0.008277140000000571, 'disk_reads': 3000, 'disk_writes': 3000, 'initial_runs': 2, 'merge_passes': 1}
+{'records': 1000, 'method': 'external', 'run_size': 1000, 'fan_in': 2, 'median_seconds': 0.005382054000001801, 'disk_reads': 2000, 'disk_writes': 2000, 'initial_runs': 1, 'merge_passes': 0}
+{'records': 1000, 'method': 'external', 'run_size': 1000, 'fan_in': 4, 'median_seconds': 0.0054629000000012695, 'disk_reads': 2000, 'disk_writes': 2000, 'initial_runs': 1, 'merge_passes': 0}
+{'records': 5000, 'method': 'memory', 'run_size': '', 'fan_in': '', 'median_seconds': 0.012845936000001501, 'disk_reads': 5000, 'disk_writes': 5000, 'initial_runs': 0, 'merge_passes': 0}
+{'records': 5000, 'method': 'external', 'run_size': 500, 'fan_in': 2, 'median_seconds': 0.07493819500000143, 'disk_reads': 30000, 'disk_writes': 30000, 'initial_runs': 10, 'merge_passes': 4}
+{'records': 5000, 'method': 'external', 'run_size': 500, 'fan_in': 4, 'median_seconds': 0.050647798500001784, 'disk_reads': 20000, 'disk_writes': 20000, 'initial_runs': 10, 'merge_passes': 2}
+{'records': 5000, 'method': 'external', 'run_size': 1000, 'fan_in': 2, 'median_seconds': 0.07370912549999886, 'disk_reads': 25000, 'disk_writes': 25000, 'initial_runs': 5, 'merge_passes': 3}
+{'records': 5000, 'method': 'external', 'run_size': 1000, 'fan_in': 4, 'median_seconds': 0.05510424749999743, 'disk_reads': 20000, 'disk_writes': 20000, 'initial_runs': 5, 'merge_passes': 2}

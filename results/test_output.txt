@@ -1,0 +1,9 @@
+test_empty_file (test_external_sort.ExternalSortTests.test_empty_file) ... ok
+test_external_sorted_and_stable (test_external_sort.ExternalSortTests.test_external_sorted_and_stable) ... ok
+test_invalid_parameters (test_external_sort.ExternalSortTests.test_invalid_parameters) ... ok
+test_matches_memory_baseline (test_external_sort.ExternalSortTests.test_matches_memory_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK
