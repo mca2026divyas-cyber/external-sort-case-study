@@ -2,3 +2,6 @@ __pycache__/\n*.py[cod]\n.venv/\n.env\nresults/*.csv\ndata/*.csv\n.venv/
 __pycache__/
 .pytest_cache/
 *.pyc
+.venv/
+__pycache__/
+.pytest_cache/

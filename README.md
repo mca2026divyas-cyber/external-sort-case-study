@@ -44,4 +44,4 @@ The `disk_reads` and `disk_writes` counters are logical CSV-record operations pe
 - `docs/REPORT.md`: benchmark and analysis report
 - `src/` and `tests/`: source code and 12 unit tests
 - `results/`: benchmark.csv, benchmark_comparison.png, test_output.txt
-- `presentation/External_Sorting_Slides.pptx`: 4-slide presentation
+- `presentation/External_Sorting_Slides.pdf`: 4-slide presentation
